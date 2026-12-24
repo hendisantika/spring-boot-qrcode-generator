@@ -1,4 +1,4 @@
-FROM maven:3.10.0-eclipse-temurin-27-alpine AS build
+FROM maven:3.10.2-eclipse-temurin-27-alpine AS build
 
 WORKDIR /project
 
